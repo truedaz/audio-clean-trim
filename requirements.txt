@@ -1,0 +1,6 @@
+moviepy
+pydub
+noisereduce
+librosa
+soundfile
+numpy
